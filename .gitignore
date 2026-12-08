@@ -1,0 +1,14 @@
+# Course-provided files (real company data under NDA) - not redistributed
+parka_orders.csv
+product_master.csv
+cost_parameters.csv
+country_segments.csv
+season_actuals.csv
+HACKATHON_BRIEF.pdf
+score.py
+
+# Generated on the day
+commitment.csv
+
+.DS_Store
+__pycache__/
